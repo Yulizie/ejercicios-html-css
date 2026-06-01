@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.menu {
+    height: 100px;
+   background-color: #9B41DC; /* Azul medio */
+}
+
+.sidebar {
+    float: left;
+    width: 200px;
+    height: 300px;
+    background-color: #F65B28; /* Rojo */
+}
+
+.content {
+    float: left;
+    width: 400px;
+    height: 650px;
+    background-color: #F5CF8E; /* Amarillo */
+}
+
+.page {
+    width: 900px;
+    margin: 0 auto;
+    overflow: hidden;
+    border: 1px solid red;
+}
+
+.footer {
+    clear: both;
+    width: 100%;
+    height: 200px;
+    background-color: #78FF1F; /* Azul claro */
+}
